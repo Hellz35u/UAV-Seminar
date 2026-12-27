@@ -1,0 +1,4 @@
+# Windows scripts need CRLF even in a ZIP downloaded from GitHub.
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+launcher/*.lock text eol=lf
